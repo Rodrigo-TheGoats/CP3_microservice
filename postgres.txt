@@ -1,0 +1,27 @@
+IMAGE          CREATED       CREATED BY                                      SIZE      COMMENT
+b5b154cfe5bf   3 weeks ago   CMD ["postgres"]                                0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   EXPOSE map[5432/tcp:{}]                         0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   STOPSIGNAL SIGINT                               0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENTRYPOINT ["docker-entrypoint.sh"]             0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c ln -sT docker-ensure-initdb.s…   16.4kB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   COPY docker-entrypoint.sh docker-ensure-init…   36.9kB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   VOLUME [/var/lib/postgresql]                    0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c ln -svT . /var/lib/postgresql…   16.4kB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV PGDATA=/var/lib/postgresql/18/docker        0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c install --verbose --directory…   12.3kB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -eux;  dpkg-divert --add …   106kB     buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -ex;   export PYTHONDONTW…   341MB     buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV PG_VERSION=18.0-1.pgdg13+3                  0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV PATH=/usr/local/sbin:/usr/local/bin:/usr…   0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV PG_MAJOR=18                                 0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -ex;  key='B97B0AFCAA1A47…   24.6kB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c mkdir /docker-entrypoint-init…   8.19kB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -eux;  apt-get update;  a…   3.82MB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV LANG=en_US.utf8                             0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -eux;  if [ -f /etc/dpkg/…   27.3MB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -eux;  savedAptMark="$(ap…   3.74MB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV GOSU_VERSION=1.19                           0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -ex;  apt-get update;  ap…   16.9MB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -eux;  groupadd -r postgr…   53.2kB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   # debian.sh --arch 'amd64' out/ 'trixie' '@1…   87.4MB    debuerreotype 0.16
+postgres     latest      b5b154cfe5bf   3 weeks ago    643MB

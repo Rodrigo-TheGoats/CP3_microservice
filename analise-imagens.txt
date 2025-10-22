@@ -1,0 +1,66 @@
+Comparação entre as imagens Docker:
+
+Tamanho:
+
+* PostgreSQL: 643MB (maior)
+
+* Nginx: 225MB
+
+* Redis: 200MB (menor)
+
+Número de camadas:
+
+* PostgreSQL: 25 camadas
+
+* Nginx: 17 camadas
+
+* Redis: 14 camadas
+
+Versão base:
+
+* Nginx: latast
+
+* PostgreSQL: latast
+
+* Redis: latest
+
+- Por que algumas imagens são maiores que outras?
+As diferenças de tamanho ocorrem devido a:
+
+1. Dependências e ferramentas: PostgreSQL (643MB) precisa de um ambiente completo com mais bibliotecas e ferramentas para um SGBD robusto
+
+2. Binários compilados: PostgreSQL inclui o próprio servidor compilado (+341MB em uma camada)
+
+3. Complexidade do serviço: Banco de dados vs servidor web vs cache em memória
+
+4. Base image: Todas usam Debian, mas versões diferentes (Bookworm vs Trixie)
+
+5. Camadas acumulativas: Mais RUN commands = mais camadas = potencialmente maior tamanho
+
+- O que significa a tag "alpine"?
+Alpine refere-se a imagens baseadas no Alpine Linux, conhecidas por:
+
+1. Tamanho mínimo: Imagens de apenas 5MB vs Debian's 80MB+
+
+2. Segurança: Superfície de ataque reduzida (menos pacotes)
+
+3. Eficiência: Ideal para containers, focado no essencial
+
+4. Uso de musl libc: Biblioteca C alternativa mais leve
+
+Exemplo: redis:alpine seria significativamente menor que redis:latest
+
+- Qual a importância do versionamento?
+O versionamento é CRÍTICO porque:
+
+1. Reprodutibilidade: Garante que a aplicação funcione consistentemente
+
+2. Segurança: Permite aplicar patches específicos e controlar atualizações
+
+3. Estabilidade: Evita "surpresas" com breaking changes
+
+4. Rollback: Facilita voltar a versões anteriores se necessário
+
+5. Dependências: Controla versões específicas de software (ex: PG_MAJOR=18)
+
+Exemplo prático: Usar postgres:18 é mais seguro que postgres:latest que pode atualizar para versão 19 com breaking changes.

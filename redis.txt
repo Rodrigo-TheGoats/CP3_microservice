@@ -1,0 +1,15 @@
+IMAGE          CREATED       CREATED BY                                      SIZE      COMMENT
+4521b581dbdd   2 weeks ago   CMD ["redis-server"]                            0B        buildkit.dockerfile.v0
+<missing>      2 weeks ago   EXPOSE map[6379/tcp:{}]                         0B        buildkit.dockerfile.v0
+<missing>      2 weeks ago   ENTRYPOINT ["docker-entrypoint.sh"]             0B        buildkit.dockerfile.v0
+<missing>      2 weeks ago   COPY docker-entrypoint.sh /usr/local/bin/ # …   24.6kB    buildkit.dockerfile.v0
+<missing>      2 weeks ago   WORKDIR /data                                   4.1kB     buildkit.dockerfile.v0
+<missing>      2 weeks ago   VOLUME [/data]                                  0B        buildkit.dockerfile.v0
+<missing>      2 weeks ago   RUN /bin/sh -c mkdir /data && chown redis:re…   8.19kB    buildkit.dockerfile.v0
+<missing>      2 weeks ago   RUN /bin/sh -c set -eux;   savedAptMark="$(a…   62.6MB    buildkit.dockerfile.v0
+<missing>      2 weeks ago   ENV REDIS_DOWNLOAD_SHA=e355378d7f97efd06321f…   0B        buildkit.dockerfile.v0
+<missing>      2 weeks ago   ENV REDIS_DOWNLOAD_URL=https://github.com/re…   0B        buildkit.dockerfile.v0
+<missing>      2 weeks ago   RUN /bin/sh -c set -eux;  apt-get update;  a…   41kB      buildkit.dockerfile.v0
+<missing>      2 weeks ago   RUN /bin/sh -c set -eux;  groupadd -r -g 999…   41kB      buildkit.dockerfile.v0
+<missing>      2 weeks ago   # debian.sh --arch 'amd64' out/ 'bookworm' '…   85.2MB    debuerreotype 0.16
+redis        latest      4521b581dbdd   2 weeks ago    200MB
